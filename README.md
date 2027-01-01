@@ -11,6 +11,10 @@ No `sudo`, no external packages (`pip install`), just Python's standard library 
 - **Active Connections:** count of live `ESTABLISHED` TCP connections
 - **Firewall:** macOS Application Firewall status (`ON` / `OFF`)
 
+
+<img width="212" height="131" alt="netwatchss" src="https://github.com/user-attachments/assets/50ba27e8-f342-4462-ad76-b71ade87792b" />
+
+
 ## Quick start
 
 ```bash
